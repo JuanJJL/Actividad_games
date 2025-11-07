@@ -1,0 +1,112 @@
+/* Estructura general */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+}
+
+/* Contenedor principal dividido 50/50 */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left-side {
+  flex: 1;
+  background-color: #f8f9fb;
+}
+
+.right-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8f0fe;
+}
+
+/* Tarjeta de login */
+.login-card {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 380px;
+  text-align: center;
+}
+
+/* Logo */
+.logo img {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 10px 0 5px;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+label {
+  display: block;
+  text-align: left;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+/* Botón */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background-color: #1d4ed8;
+}
+
+/* Enlaces */
+.forgot, .contact a {
+  color: #2563eb;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.contact {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 15px;
+}
