@@ -14,7 +14,21 @@ body {
 
 .left-side {
   flex: 1;
-  background-color: #f8f9fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8f0fe;
+  width: 380000000000000000px;
+  border-right: 5px solid;
+  border-right-color: rgb(1, 255, 1);
+}
+
+#Jhon_sena{
+  background: #fff;
+  width: 100%;
+  text-align: center;
+  height: 100%;
+  opacity: 0.9;
 }
 
 .right-side {
